@@ -6,5 +6,5 @@ app = FastAPI()
 def mostrar_favoritos():
     return {
         "nombre": "Emily Flor de Maria Cordon Ruiz",
-        "cancion_favorita": "[FREE]5202 Type Beat"
+        "album_favorito": "Aveces solo me divierto"
     }
